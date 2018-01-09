@@ -1,0 +1,1 @@
+* [Lost Pubs](http://www.closedpubs.co.uk/cambridgeshire/cambridge.html)
